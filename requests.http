@@ -1,0 +1,40 @@
+### GET all books
+GET http://localhost:8080/api/books
+
+### GET book by id
+GET http://localhost:8080/api/books/1
+
+### POST create book
+POST http://localhost:8080/api/books
+Content-Type: application/json
+
+{
+  "title": "Мастер и Маргарита",
+  "isbn": "978-5-17-123458-1",
+  "publicationDate": "1967-01-01",
+  "availableCopies": 3,
+  "authorId": 1,
+  "categoryId": 1
+}
+
+### PUT update book
+PUT http://localhost:8080/api/books/1
+Content-Type: application/json
+
+{
+  "title": "Война и мир (обновлено)",
+  "isbn": "978-5-17-123456-7",
+  "publicationDate": "1869-01-01",
+  "availableCopies": 10,
+  "authorId": 1,
+  "categoryId": 1
+}
+
+### DELETE book 2
+DELETE http://localhost:8080/api/books/2
+
+### GET users
+GET http://localhost:8080/api/users
+
+### GET user by email
+GET http://localhost:8080/api/users/email/admin@library.com
